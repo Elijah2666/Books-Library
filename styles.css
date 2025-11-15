@@ -1,0 +1,117 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #fff9ed;
+  color: #503c17;
+  margin: 0;
+}
+.top-bar {
+  background: #f7c948;
+  text-align: center;
+  color: #503c17;
+  font-weight: bold;
+  padding: 10px 0;
+  font-size: 1.05em;
+  letter-spacing: 0.04em;
+  box-shadow: 0 1px 8px rgba(0,0,0,.04);
+}
+.header {
+  background: linear-gradient(90deg, #fff9ed 70%, #ecd9b2 100%);
+  text-align: center;
+  padding: 38px 0 26px 0;
+  color: #614a22;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+  position: relative;
+}
+.logo-circle {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: #f7c948;
+  box-shadow: 0 1px 6px rgba(0,0,0,.09);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 14px auto;
+}
+.logo-icon {
+  font-size: 2.2em;
+}
+.header h1 {
+  margin-bottom: 6px;
+  font-size: 2em;
+  font-weight: bold;
+  color: #503c17;
+  text-shadow: 1px 1px 4px #ecd9b2;
+}
+.subtitle {
+  font-size: 1.08em;
+  color: #614a22;
+  margin-bottom: 0;
+}
+.book-section {
+  max-width: 800px;
+  margin: 28px auto;
+  padding: 0 16px;
+}
+.book-section h2 {
+  font-size: 1.33em;
+  background: #f7c948;
+  color: #503c17;
+  display: inline-block;
+  padding: 5px 18px;
+  border-radius: 10px;
+  box-shadow: 0 1px 6px rgba(0,0,0,.05);
+  margin-bottom: 22px;
+}
+.book-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+.book-card {
+  background: #fff;
+  border: 1.5px solid #ecd9b2;
+  border-radius: 15px;
+  box-shadow: 0 2px 14px rgba(247, 201, 72, 0.09), 0 1px 6px rgba(0,0,0,0.04);
+  padding: 22px 18px 20px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: transform 0.15s;
+}
+.book-card:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 4px 18px #f7c94855, 0 2px 12px rgba(0,0,0,0.04);
+}
+.book-title {
+  font-weight: 600;
+  font-size: 1.18em;
+  margin-bottom: 4px;
+  color: #614a22;
+}
+.book-meta {
+  font-size: 0.97em;
+  color: #a3874d;
+  margin-bottom: 13px;
+  opacity: 0.79;
+}
+.download-btn {
+  align-self: flex-end;
+  background: linear-gradient(90deg, #f7c948, #ffde7b);
+  color: #503c17;
+  font-weight: bold;
+  padding: 8px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 1em;
+  box-shadow: 0 2px 6px rgba(247, 201, 72, 0.1);
+  border: none;
+  cursor: pointer;
+  transition: background 0.16s, color 0.16s;
+}
+.download-btn:hover,
+.download-btn:focus {
+  background: linear-gradient(90deg, #ffd660 60%, #f7c948 100%);
+  color: #432a0b;
+  letter-spacing: 0.01em;
+}
